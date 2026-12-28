@@ -1,4 +1,10 @@
-# MicroWifi
+# MicroWifi · De Android a Windows por Wi-Fi
+
+Cada paquete transporta 480 muestras de voz a 48 kHz, equivalentes a 10 ms de audio. El proyecto cubre ambos extremos del recorrido, desde Android hasta el receptor de Windows.
+
+[Formato del paquete](android/app/src/main/kotlin/com/microwifi/android/WireProtocol.kt) · [Recepción en Windows](windows/stream.hpp)
+
+Para revisar el protocolo sin conectar dos equipos, consulta las [pruebas del receptor](windows/stream_test.cpp). La [guía del proyecto](GUIA-PROYECTO.md) describe el recorrido completo.
 
 Micrófono de Android para Windows 10 por Wi‑Fi local. El teléfono envía voz al PC y el receptor la entrega a un dispositivo de audio virtual. El PC puede estar conectado al router por Ethernet.
 
